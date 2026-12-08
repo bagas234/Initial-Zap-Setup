@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+mock_lock.db
+*.db
+*.sqlite
+*.sqlite3
+.env
+command.txt
+/instance/device_storage/*
+!/instance/device_storage/.gitkeep
+*.log
+.pytest_cache/
